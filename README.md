@@ -1,165 +1,193 @@
 # RecallDesk
 
-### Remember what matters. Retrieve it when you need it.
+### Customer Intelligence, Connected.
 
-RecallDesk is an AI-powered memory and information assistant designed to make capturing, organizing, and retrieving information more intuitive. By combining conversational AI with a modern web experience, RecallDesk aims to help users turn scattered information into meaningful, accessible knowledge.
+**Bring the history into the moment. Give every reply a better place to begin.**
+
+RecallDesk is a customer intelligence and context-management platform designed to help customer support teams deliver more informed, personalized experiences. It focuses on connecting customer conversations, preserving useful context, and making relevant information available when the customer returns.
+
+Rather than treating every support interaction as an isolated conversation, RecallDesk explores how persistent customer context can help teams understand the bigger picture and respond with greater continuity.
+
+**Live Demo:** https://recall-desk-eight.vercel.app/
 
 ---
 
 ## Overview
 
-Information is valuable, but finding the right information at the right time can be difficult. RecallDesk is built around a simple idea: make important information easier to revisit, understand, and use.
+Customer support becomes more effective when the right context is available at the right time.
 
-Through its interactive interface, memory-focused experiences, and AI-assisted conversations, RecallDesk provides a foundation for a more organized and accessible personal knowledge experience.
+RecallDesk is built around a simple workflow:
 
-## Core Features
+**Retrieve → Connect → Respond**
 
-- **AI-Powered Conversations** — Interact with an assistant through a conversational interface.
-- **Memory-Centric Experience** — Explore and revisit information through dedicated memory-focused components.
-- **Interactive Memory Stories** — Present information through a more engaging, narrative-driven interface.
-- **Dashboard Experience** — Access the application's core functionality through a dedicated workspace.
-- **Interactive Demo** — Explore selected functionality through the demo experience.
-- **Modern Web Interface** — A clean, responsive application experience built with modern web technologies.
+- **Retrieve:** Bring relevant customer history and previously established context into view.
+- **Connect:** Relate conversations, preferences, and useful details to build a more complete picture.
+- **Respond:** Use the available context as a foundation for the next customer interaction.
 
-*Feature availability depends on the current implementation and configuration.*
+The goal is to reduce repetitive conversations, improve continuity, and create a support experience that feels more informed and consistent.
+
+## Key Features
+
+### Persistent Customer Context
+A memory-focused experience designed to retain useful customer details and make them accessible during future interactions.
+
+### Context-Aware Support Workflow
+A customer support concept centered on using relevant history to inform the next response rather than starting from scratch.
+
+### Interactive Memory Story
+A visual walkthrough demonstrating how information can move from a conversation into persistent context and inform a later interaction.
+
+### RecallDesk Workspace
+A dedicated sign-in experience for accessing the application.
+
+### Interactive Demo
+An opportunity to explore a synthetic workspace without creating an account, where available.
+
+### Modern Web Experience
+A thoughtfully designed interface combining product storytelling, visual context flows, and a dedicated workspace.
+
+## Product Preview
+
+Explore the live application to experience the interface and memory-flow walkthrough.
+
+**[Launch RecallDesk](https://recall-desk-eight.vercel.app/)**
 
 ## Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| Next.js | Application framework |
-| React | Component-based user interface |
+| Next.js | Web application framework |
+| React | Component-based UI development |
 | TypeScript | Type-safe application development |
-| CSS | Styling and responsive layouts |
-| Node.js | JavaScript runtime |
-| Git & GitHub | Version control and collaboration |
+| CSS | Visual design and responsive styling |
+| Supabase | Authentication infrastructure |
+| Vercel | Application deployment |
+| GitHub | Source control and collaboration |
 
 ## Getting Started
 
-Follow the instructions below to run RecallDesk locally.
+Run RecallDesk locally by following the steps below.
 
 ### Prerequisites
 
-Ensure the following tools are installed:
+Install the following tools:
 
 - [Node.js](https://nodejs.org/)
 - npm
 - [Git](https://git-scm.com/)
 
-### Installation
-
-**1. Clone the repository**
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/shaguftahhh/RecallDesk.git
 ```
 
-**2. Navigate to the project directory**
+### 2. Navigate to the project directory
 
 ```bash
 cd RecallDesk
 ```
 
-**3. Install dependencies**
+### 3. Install dependencies
 
 ```bash
 npm install
 ```
 
-**4. Configure environment variables**
+### 4. Configure environment variables
 
-If your configuration requires external APIs or credentials, create a `.env.local` file in the project root and add the environment variables required by the application.
+Review `.env.example` or `.env.local.example`, if present, and configure the environment variables required by the application.
 
-Do not commit secrets, API keys, or credentials to version control.
+For Supabase authentication or any external services, use the appropriate project credentials and configuration.
 
-**5. Start the development server**
+Keep private keys and secrets in environment variables. Never commit credentials to GitHub.
 
-```bash
-npm run dev
-```
-
-**6. Open the application**
-
-Navigate to [http://localhost:3000](http://localhost:3000).
-
-## Project Structure
-
-The following is a high-level overview of the application's expected structure. Individual directories may vary as development progresses.
-
-```text
-RecallDesk/
-├── app/
-│   ├── api/            # Application API routes
-│   ├── components/     # Reusable UI components
-│   ├── dashboard/      # Dashboard experience
-│   ├── demo/           # Demo experience
-│   ├── page.tsx        # Application entry page
-│   └── layout.tsx      # Root application layout
-├── lib/                # Shared utilities and application logic
-├── public/             # Static assets
-├── package.json        # Dependencies and scripts
-├── next.config.ts      # Next.js configuration
-└── README.md
-```
-
-## Development
-
-To run the application in development mode:
+### 5. Start the development server
 
 ```bash
 npm run dev
 ```
 
-To create a production build:
+Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+### 6. Create a production build
 
 ```bash
 npm run build
 ```
 
-To start the production server after building:
+To run the production build locally after it completes successfully:
 
 ```bash
 npm run start
 ```
 
-Run these commands from the project root. They assume the corresponding scripts are defined in `package.json`.
+## Project Structure
 
-## Project Vision
+The application includes the following major areas:
 
-RecallDesk aims to make personal knowledge more accessible by reducing the friction between storing information and finding it again.
+```text
+RecallDesk/
+├── app/
+│   ├── api/             # API endpoints
+│   ├── components/      # Shared interface components
+│   ├── dashboard/       # Workspace and dashboard
+│   ├── demo/            # Demo experience
+│   ├── layout.tsx       # Root application layout
+│   └── page.tsx         # Main landing page
+├── lib/                 # Shared utilities and logic
+├── public/              # Static assets, if configured
+├── package.json         # Dependencies and scripts
+├── next.config.ts       # Next.js configuration
+└── README.md
+```
 
-The long-term vision is to create a more natural way to interact with information: one that emphasizes accessibility, context, and usefulness rather than simply accumulating data.
+*This is a high-level overview. Refer to the repository for the complete, current structure.*
+
+## Design Principles
+
+- **Context over repetition:** Make useful customer history available when it matters.
+- **Continuity across interactions:** Treat customer conversations as connected experiences.
+- **Clarity by design:** Present information through a focused, approachable interface.
+- **Responsible information handling:** Protect customer data and configure access appropriately.
 
 ## Roadmap
 
-Potential areas for future development include:
+Potential areas for continued development include:
 
-- More advanced contextual memory retrieval
-- Improved search and information organization
-- Personalized assistant experiences
-- Enhanced accessibility and mobile responsiveness
-- Integrations with external productivity tools
-- Expanded privacy and data-management controls
+- More advanced contextual retrieval
+- Improved customer-history organization and search
+- Better visibility into customer preferences and prior outcomes
+- Enhanced support workflows and response assistance
+- Expanded accessibility and responsive design
+- Additional integrations with customer support platforms
 
-## Contributing
+*Roadmap items describe potential future improvements and are not necessarily implemented features.*
 
-Contributions, suggestions, and feedback are welcome.
+## Deployment
 
-1. Fork the repository.
-2. Create a feature branch.
-3. Implement and test your changes.
-4. Submit a pull request describing the changes.
+RecallDesk is deployed on Vercel.
 
-Please ensure your changes are clear, maintainable, and consistent with the existing project structure.
+**Production URL:** https://recall-desk-eight.vercel.app/
 
+The application can be updated through the connected GitHub repository and redeployed through Vercel when the configured deployment pipeline is working.
+
+## Author
+
+**Syed Shaguftah Mahnoor**
+
+GitHub: [@shaguftahhh](https://github.com/shaguftahhh)
 
 ## License
 
-No license has currently been specified. All rights remain with the respective copyright holder unless a license is added to the repository.
+No open-source license has been specified in this repository. Unless a license is added, reuse and redistribution remain subject to applicable copyright law.
 
 ---
 
-<p align="center">
-  <strong>RecallDesk</strong><br/>
-  Remember what matters. Retrieve it when you need it.
-</p>
+<div align="center">
+
+**RecallDesk**
+
+*Support that starts one step ahead.*
+
+</div>
