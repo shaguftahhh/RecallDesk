@@ -152,11 +152,6 @@ Contributions, suggestions, and feedback are welcome.
 
 Please ensure your changes are clear, maintainable, and consistent with the existing project structure.
 
-## Author
-
-**Syed Shaguftah Mahnoor**
-
-GitHub: [@shaguftahhh](https://github.com/shaguftahhh)
 
 ## License
 
