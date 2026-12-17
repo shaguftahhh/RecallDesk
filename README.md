@@ -26,7 +26,7 @@ RecallDesk is built around a simple workflow:
 
 The goal is to reduce repetitive conversations, improve continuity, and create a support experience that feels more informed and consistent.
 
-## Key Features
+## Key Features:
 
 ### Persistent Customer Context
 A memory-focused experience designed to retain useful customer details and make them accessible during future interactions.
