@@ -37,7 +37,11 @@ export default function MemoryStory() {
                 <clipPath id="storyCardReveal"><motion.rect x="42" y="91" height="77" rx="8" style={reduce ? { width: 160 } : { width: cardReveal }}/></clipPath>
               </defs>
               <path className="story-guide" d="M180 133 C252 133 236 194 286 194 S359 130 420 130"/>            
-              <motion.path className="story-flow-path" d="M180 133 C252 133 236 194 286 194 S359 130 420 130" pathLength={reduce ? 1 : pathProgress}/>
+              
+<motion.path className="story-flow-path" d="M180 133 C252 133 236 194 286 194 S359 130 420 130" style={{ pathLength: reduce ? 1 : pathProgress }} />
+
+<motion.path className="story-flow-path secondary" d="M180 256 C243 256 234 203 286 194 S362 252 420 252" style={{ pathLength: reduce ? 1 : pathProgress }} />
+
               <path className="story-guide secondary" d="M180 256 C243 256 234 203 286 194 S362 252 420 252"/          
               <motion.path className="story-flow-path secondary" d="M180 256 C243 256 234 203 286 194 S362 252 420 252" pathLength={reduce ? 1 : pathProgress}/>
               <g clipPath="url(#storyCardReveal)"><rect x="42" y="91" width="160" height="77" rx="8" fill="#14242d" stroke="#96c8d32d"/><path d="M58 113h15v15H58z" fill="#6eafc522" stroke="#8cd4dc"/><path d="M62 119h7M62 122h6" stroke="#b2e6e7"/><text x="84" y="122" fill="#e0ebee" fontSize="11">Customer message</text><text x="58" y="146" fill="#91a5ae" fontSize="9">“The unit leaks at the base.”</text></g>
