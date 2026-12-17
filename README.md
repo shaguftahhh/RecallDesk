@@ -172,11 +172,6 @@ RecallDesk is deployed on Vercel.
 
 The application can be updated through the connected GitHub repository and redeployed through Vercel when the configured deployment pipeline is working.
 
-## Author
-
-**Syed Shaguftah Mahnoor**
-
-GitHub: [@shaguftahhh](https://github.com/shaguftahhh)
 
 ## License
 
